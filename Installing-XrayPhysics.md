@@ -13,6 +13,9 @@ If using the Python binding, one only needs the standard Python packages, includ
 > ./etc/build.sh
 ```
 
+## Mac OS
+Needs to be compiled with gcc
+
 ## Windows
 ```
 > cd XrayPhysics
