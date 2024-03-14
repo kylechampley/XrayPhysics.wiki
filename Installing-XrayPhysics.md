@@ -1,7 +1,7 @@
 
 
 ## Dependencies
-[cmake version 3.0 or newer](https://cmake.org/download/)
+all operating systems: [cmake version 3.0 or newer](https://cmake.org/download/)
 
 Linux: gcc compiler
 
@@ -11,22 +11,38 @@ Windows: [Visual Studio 2019](https://my.visualstudio.com/Downloads?q=visual%20s
 If using the Python binding, one only needs the standard Python packages, including numpy.
 
 ## Install using PIP
+### If you are on a Mac, you must first set the PATH variable for CMake
 ```
+PATH="/Applications/CMake.app/Contents/bin":"$PATH"
+```
+Then installation on any system (Linux, Windows, or Mac) is done with the following commands:
+```
+cd XrayPhysics
 pip install .
 ```
 
-## Install on Linux using CMake
+## Compile C/C++ code only (using CMake)
+
+### Linux
 ```
-> cd XrayPhysics
-> ./etc/build.sh
+cd XrayPhysics
+sh ./etc/build.sh
 ```
 
-## Install on Mac OS using CMake
-Needs to be compiled with gcc
+### Mac
+```
+PATH="/Applications/CMake.app/Contents/bin":"$PATH"
+cd XrayPhysics
+sh ./etc/build.sh
+```
 
-## Install on Windows using CMake
+### Windows
 ```
-> cd XrayPhysics
-> .\etc\win_build.bat
+cd XrayPhysics
+.\etc\win_build.bat
 ```
-After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here: XrayPhysics\win_build\xrayphysics.sln
+After running the command above, one may use Visual Studio to make changes and re-compile by using the solution file here:  
+XrayPhysics\win_build\xrayphysics.sln  
+
+Don't forget to change to "Release".
+
